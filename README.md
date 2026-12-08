@@ -26,7 +26,7 @@ proyecto de practica de platzi para el manejo de git-hub
 5. ⬆️ Pushed undefined commit(s) to [Fabrica-escuela-proyectos/Proyecto2026-2](https://github.com/Fabrica-escuela-proyectos/Proyecto2026-2)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 7th, 2026, 7:09:13 PM
+Last Updated: Tuesday, December 8th, 2026, 9:46:12 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## nota
