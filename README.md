@@ -22,11 +22,9 @@ proyecto de practica de platzi para el manejo de git-hub
 1. ⬆️ Pushed undefined commit(s) to [leniaso/Proyecto-de-matrices-inversas](https://github.com/leniaso/Proyecto-de-matrices-inversas)<br>
 2. ⬆️ Pushed undefined commit(s) to [leniaso/Proyecto-de-matrices-inversas](https://github.com/leniaso/Proyecto-de-matrices-inversas)<br>
 3. ⬆️ Pushed undefined commit(s) to [Fabrica-escuela-proyectos/Proyecto2026-2](https://github.com/Fabrica-escuela-proyectos/Proyecto2026-2)<br>
-4. ⬆️ Pushed undefined commit(s) to [leniaso/Proyecto-de-matrices-inversas](https://github.com/leniaso/Proyecto-de-matrices-inversas)<br>
-5. ⬆️ Pushed undefined commit(s) to [Fabrica-escuela-proyectos/Proyecto2026-2](https://github.com/Fabrica-escuela-proyectos/Proyecto2026-2)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Monday, December 28th, 2026, 3:32:28 PM
+Last Updated: Tuesday, December 29th, 2026, 1:28:13 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## nota
