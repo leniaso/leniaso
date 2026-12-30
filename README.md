@@ -19,10 +19,9 @@ proyecto de practica de platzi para el manejo de git-hub
 
 ## :zap: Actividad reciente
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [leniaso/Proyecto-de-matrices-inversas](https://github.com/leniaso/Proyecto-de-matrices-inversas)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 30th, 2026, 4:54:00 AM
+Last Updated: Wednesday, December 30th, 2026, 1:38:57 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## nota
