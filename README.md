@@ -21,7 +21,7 @@ proyecto de practica de platzi para el manejo de git-hub
 <!--RECENT_ACTIVITY:start-->
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Wednesday, December 30th, 2026, 11:49:31 PM
+Last Updated: Thursday, December 31st, 2026, 4:57:52 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## nota
